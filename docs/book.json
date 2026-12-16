@@ -55,58 +55,28 @@
   "processed_decision": "2026-09-16-1552-note",
   "candidates": [
     {
-      "symbol": "TAIKOUSDT",
+      "symbol": "NEARUSDT",
+      "side": "SHORT",
+      "score": 6.6,
+      "price": 2.3717,
+      "sl": 2.3923,
+      "tp": 2.3407,
+      "setup": "TEPE",
+      "rsi": 68.7
+    },
+    {
+      "symbol": "LUMIAUSDT",
       "side": "LONG",
-      "score": 5.7,
-      "price": 0.05117,
-      "sl": 0.049702,
-      "tp": 0.053372,
-      "setup": "DIP",
-      "rsi": 31.8
-    },
-    {
-      "symbol": "RAMUSDT",
-      "side": "SHORT",
-      "score": 5.27,
-      "price": 4.501,
-      "sl": 4.6904,
-      "tp": 4.2313,
+      "score": 5.0,
+      "price": 0.04212,
+      "sl": 0.040314,
+      "tp": 0.044613,
       "setup": "MOMENTUM",
-      "rsi": 34.9
-    },
-    {
-      "symbol": "CLUSDT",
-      "side": "SHORT",
-      "score": 5.2,
-      "price": 76.52,
-      "sl": 77.0558,
-      "tp": 75.7591,
-      "setup": "MOMENTUM",
-      "rsi": 36.2
-    },
-    {
-      "symbol": "EWZUSDT",
-      "side": "SHORT",
-      "score": 5.1,
-      "price": 29.398,
-      "sl": 30.1379,
-      "tp": 28.3311,
-      "setup": "MOMENTUM",
-      "rsi": 24.1
-    },
-    {
-      "symbol": "TSMUSDT",
-      "side": "SHORT",
-      "score": 5.09,
-      "price": 321.99,
-      "sl": 326.962,
-      "tp": 314.834,
-      "setup": "MOMENTUM",
-      "rsi": 32.1
+      "rsi": 53.8
     }
   ],
   "stats": {
-    "updated_at": "2026-12-15T20:01:14+03:00",
+    "updated_at": "2026-12-16T11:02:56+03:00",
     "start_equity": 300.0,
     "equity": 299.34,
     "realized": -0.66,
@@ -130,8 +100,8 @@
   },
   "last_thought": "NEAR short duruyor, küçük artıda. Pompayı kör kovalamıyorum ama BR/SYN izleme listesinde: ilk 15m kırmızı + hacim düşüşü gelirse short yazarım. Haber yokken +100% devam da edebilir.",
   "last_thought_at": "2026-09-16T15:52:00+03:00",
-  "scan_at": "2026-12-15 04:27:51 TR",
-  "scanned": 126,
+  "scan_at": "2026-12-15 23:40:49 TR",
+  "scanned": 137,
   "watch": [
     {
       "symbol": "BRUSDT",
@@ -146,11 +116,25 @@
       "trigger": "ilk gerçek geri çekilme, şimdi değil"
     },
     {
-      "symbol": "ARKUSDT",
+      "symbol": "FRAXUSDT",
       "bias": "SHORT",
-      "why": "24s +38.46% pompa",
+      "why": "24s +90.06% pompa",
       "trigger": "ilk 15m dagitim / RSI gevsemesi / ask duvari",
-      "price": 0.1512
+      "price": 0.31373
+    },
+    {
+      "symbol": "POWERUSDT",
+      "bias": "SHORT",
+      "why": "24s +42.77% pompa",
+      "trigger": "ilk 15m dagitim / RSI gevsemesi / ask duvari",
+      "price": 0.1591
+    },
+    {
+      "symbol": "BASEDUSDT",
+      "bias": "SHORT",
+      "why": "24s +25.2% pompa",
+      "trigger": "ilk 15m dagitim / RSI gevsemesi / ask duvari",
+      "price": 0.05148
     }
   ],
   "watch_manual": [
@@ -169,165 +153,225 @@
   ],
   "gainers": [
     {
-      "symbol": "ARKUSDT",
-      "price": 0.1512,
-      "change24h": 38.46,
-      "vol24_usdt": 4713545.0,
-      "funding_pct": -2.0
-    },
-    {
       "symbol": "FRAXUSDT",
-      "price": 0.2032,
-      "change24h": 20.73,
-      "vol24_usdt": 5342719.0,
-      "funding_pct": -0.0895
+      "price": 0.31373,
+      "change24h": 90.06,
+      "vol24_usdt": 49220831.0,
+      "funding_pct": -0.2435
     },
     {
-      "symbol": "OUSDT",
-      "price": 1.0282,
-      "change24h": 19.93,
-      "vol24_usdt": 46802354.0,
+      "symbol": "POWERUSDT",
+      "price": 0.1591,
+      "change24h": 42.77,
+      "vol24_usdt": 14544632.0,
+      "funding_pct": 0.0677
+    },
+    {
+      "symbol": "BASEDUSDT",
+      "price": 0.05148,
+      "change24h": 25.2,
+      "vol24_usdt": 4015079.0,
       "funding_pct": 0.005
     },
     {
-      "symbol": "LSKUSDT",
-      "price": 0.1317,
-      "change24h": 15.53,
-      "vol24_usdt": 3313586.0,
-      "funding_pct": -0.4335
+      "symbol": "ARKUSDT",
+      "price": 0.132,
+      "change24h": 23.71,
+      "vol24_usdt": 9996549.0,
+      "funding_pct": -0.5219
     },
     {
       "symbol": "BANKUSDT",
-      "price": 0.01149,
-      "change24h": 12.1,
-      "vol24_usdt": 20607657.0,
-      "funding_pct": -0.916
+      "price": 0.01214,
+      "change24h": 18.32,
+      "vol24_usdt": 20618549.0,
+      "funding_pct": -0.399
     },
     {
-      "symbol": "LUMIAUSDT",
-      "price": 0.04072,
-      "change24h": 10.8,
-      "vol24_usdt": 3034100.0,
+      "symbol": "VTHOUSDT",
+      "price": 0.0003648,
+      "change24h": 17.49,
+      "vol24_usdt": 3197769.0,
+      "funding_pct": -1.0797
+    },
+    {
+      "symbol": "FARTCOINUSDT",
+      "price": 0.06027,
+      "change24h": 13.74,
+      "vol24_usdt": 5559552.0,
       "funding_pct": 0.005
-    },
-    {
-      "symbol": "SKDDUSDT",
-      "price": 8.243,
-      "change24h": 10.26,
-      "vol24_usdt": 1727430.0,
-      "funding_pct": -0.1197
     }
   ],
   "losers": [
     {
-      "symbol": "LYNUSDT",
-      "price": 0.00537,
-      "change24h": -69.97,
-      "vol24_usdt": 4736552.0,
-      "funding_pct": 0.073
-    },
-    {
-      "symbol": "SHELLUSDT",
-      "price": 0.03049,
-      "change24h": -26.23,
-      "vol24_usdt": 1529349.0,
+      "symbol": "OUSDT",
+      "price": 1.023,
+      "change24h": -12.7,
+      "vol24_usdt": 30896405.0,
       "funding_pct": 0.005
     },
     {
       "symbol": "MIRAUSDT",
-      "price": 0.02768,
-      "change24h": -22.94,
-      "vol24_usdt": 10893179.0,
-      "funding_pct": -0.658
+      "price": 0.02701,
+      "change24h": -12.13,
+      "vol24_usdt": 3124563.0,
+      "funding_pct": -0.0985
     },
     {
-      "symbol": "PNUTUSDT",
-      "price": 0.01832,
-      "change24h": -18.07,
-      "vol24_usdt": 2877916.0,
-      "funding_pct": -0.0377
-    },
-    {
-      "symbol": "INITUSDT",
-      "price": 0.14985,
-      "change24h": -16.61,
-      "vol24_usdt": 13506606.0,
+      "symbol": "BLESSUSDT",
+      "price": 0.010187,
+      "change24h": -11.37,
+      "vol24_usdt": 2112002.0,
       "funding_pct": 0.005
     },
     {
-      "symbol": "BTWUSDT",
-      "price": 3.47902,
-      "change24h": -16.26,
-      "vol24_usdt": 9847296.0,
-      "funding_pct": -0.0892
+      "symbol": "PIEVERSEUSDT",
+      "price": 4.33004,
+      "change24h": -9.86,
+      "vol24_usdt": 3914168.0,
+      "funding_pct": 0.0278
     },
     {
-      "symbol": "EWYUSDT",
-      "price": 120.49,
-      "change24h": -14.93,
-      "vol24_usdt": 51294361.0,
-      "funding_pct": 0.0
+      "symbol": "IDOLUSDT",
+      "price": 0.024083,
+      "change24h": -9.29,
+      "vol24_usdt": 2565255.0,
+      "funding_pct": 0.005
+    },
+    {
+      "symbol": "SNXXUSDT",
+      "price": 14.202,
+      "change24h": -9.15,
+      "vol24_usdt": 29814577.0,
+      "funding_pct": 0.0193
+    },
+    {
+      "symbol": "RIVERUSDT",
+      "price": 0.805,
+      "change24h": -7.58,
+      "vol24_usdt": 5683469.0,
+      "funding_pct": 0.005
     }
   ],
   "tape": {
-    "SYNUSDT": {
-      "symbol": "SYNUSDT",
-      "price": 0.06766,
-      "change24h": 1.87,
-      "funding_pct": 0.005,
-      "oi": 5241807.0,
-      "vol24_usdt": 2054366.0,
-      "range_loc": 9.4,
-      "high24": 0.07994,
-      "low24": 0.06639,
-      "book_imb": -66.5,
+    "BRUSDT": {
+      "symbol": "BRUSDT",
+      "price": 0.35101,
+      "change24h": -6.92,
+      "funding_pct": 0.0256,
+      "oi": 7202873.0,
+      "vol24_usdt": 9710540.0,
+      "range_loc": 47.3,
+      "high24": 0.40023,
+      "low24": 0.30692,
+      "book_imb": -0.2,
       "ask_wall": {
-        "price": 0.06783,
-        "size": 27453.0
+        "price": 0.35056,
+        "size": 1388.0
       },
       "bid_wall": {
-        "price": 0.06758,
-        "size": 43307.0
+        "price": 0.34972,
+        "size": 1962.0
+      }
+    },
+    "SYNUSDT": {
+      "symbol": "SYNUSDT",
+      "price": 0.07753,
+      "change24h": 6.0,
+      "funding_pct": 0.005,
+      "oi": 5407119.0,
+      "vol24_usdt": 2216225.0,
+      "range_loc": 80.9,
+      "high24": 0.07994,
+      "low24": 0.06731,
+      "book_imb": 25.0,
+      "ask_wall": {
+        "price": 0.07773,
+        "size": 20676.0
+      },
+      "bid_wall": {
+        "price": 0.07738,
+        "size": 4324.0
+      }
+    },
+    "POWERUSDT": {
+      "symbol": "POWERUSDT",
+      "price": 0.1601,
+      "change24h": 39.84,
+      "funding_pct": 0.068,
+      "oi": 33945487.0,
+      "vol24_usdt": 14596872.0,
+      "range_loc": 92.6,
+      "high24": 0.16475,
+      "low24": 0.10228,
+      "book_imb": -77.9,
+      "ask_wall": {
+        "price": 0.16047,
+        "size": 4358.0
+      },
+      "bid_wall": {
+        "price": 0.15991,
+        "size": 13184.0
+      }
+    },
+    "FRAXUSDT": {
+      "symbol": "FRAXUSDT",
+      "price": 0.314,
+      "change24h": 90.22,
+      "funding_pct": -0.2467,
+      "oi": 7699189.0,
+      "vol24_usdt": 48820424.0,
+      "range_loc": 84.2,
+      "high24": 0.34259,
+      "low24": 0.16153,
+      "book_imb": -14.3,
+      "ask_wall": {
+        "price": 0.31423,
+        "size": 1322.0
+      },
+      "bid_wall": {
+        "price": 0.31357,
+        "size": 4293.0
       }
     },
     "ARKUSDT": {
       "symbol": "ARKUSDT",
-      "price": 0.147,
-      "change24h": 35.23,
-      "funding_pct": -2.0,
-      "oi": 4243862.0,
-      "vol24_usdt": 4232649.0,
-      "range_loc": 74.9,
+      "price": 0.1358,
+      "change24h": 27.39,
+      "funding_pct": -0.5019,
+      "oi": 3660936.0,
+      "vol24_usdt": 9953662.0,
+      "range_loc": 54.2,
       "high24": 0.1612,
-      "low24": 0.1047,
-      "book_imb": -55.5,
+      "low24": 0.1057,
+      "book_imb": 27.2,
       "ask_wall": {
-        "price": 0.1482,
-        "size": 24466.0
+        "price": 0.1366,
+        "size": 80308.0
       },
       "bid_wall": {
-        "price": 0.1466,
-        "size": 31037.0
+        "price": 0.1349,
+        "size": 49349.0
       }
     },
-    "BRUSDT": {
-      "symbol": "BRUSDT",
-      "price": 0.34147,
-      "change24h": 7.57,
+    "BASEDUSDT": {
+      "symbol": "BASEDUSDT",
+      "price": 0.0517,
+      "change24h": 26.19,
       "funding_pct": 0.005,
-      "oi": 7463485.0,
-      "vol24_usdt": 20147600.0,
-      "range_loc": 33.1,
-      "high24": 0.41962,
-      "low24": 0.30272,
-      "book_imb": 6.4,
+      "oi": 13237973.0,
+      "vol24_usdt": 4001739.0,
+      "range_loc": 91.7,
+      "high24": 0.05268,
+      "low24": 0.04087,
+      "book_imb": 45.5,
       "ask_wall": {
-        "price": 0.34173,
-        "size": 2418.0
+        "price": 0.05181,
+        "size": 78261.0
       },
       "bid_wall": {
-        "price": 0.34117,
-        "size": 1230.0
+        "price": 0.0515,
+        "size": 48086.0
       }
     }
   }
