@@ -56,17 +56,27 @@
   "candidates": [
     {
       "symbol": "FETUSDT",
-      "side": "SHORT",
-      "score": 5.57,
-      "price": 0.0832,
-      "sl": 0.08578,
-      "tp": 0.07951,
-      "setup": "MOMENTUM",
-      "rsi": 42.0
+      "side": "LONG",
+      "score": 5.9,
+      "price": 0.0797,
+      "sl": 0.078968,
+      "tp": 0.080798,
+      "setup": "DIP",
+      "rsi": 32.0
+    },
+    {
+      "symbol": "PUMPUSDT",
+      "side": "LONG",
+      "score": 5.3,
+      "price": 0.002793,
+      "sl": 0.00276713,
+      "tp": 0.00283181,
+      "setup": "DIP",
+      "rsi": 31.2
     }
   ],
   "stats": {
-    "updated_at": "2026-12-21T01:31:36+03:00",
+    "updated_at": "2026-12-21T04:37:54+03:00",
     "start_equity": 300.0,
     "equity": 299.34,
     "realized": -0.66,
@@ -90,8 +100,8 @@
   },
   "last_thought": "NEAR short duruyor, küçük artıda. Pompayı kör kovalamıyorum ama BR/SYN izleme listesinde: ilk 15m kırmızı + hacim düşüşü gelirse short yazarım. Haber yokken +100% devam da edebilir.",
   "last_thought_at": "2026-09-16T15:52:00+03:00",
-  "scan_at": "2026-12-20 23:46:45 TR",
-  "scanned": 84,
+  "scan_at": "2026-12-21 02:54:43 TR",
+  "scanned": 92,
   "watch": [
     {
       "symbol": "BRUSDT",
@@ -108,16 +118,9 @@
     {
       "symbol": "SKYAIUSDT",
       "bias": "SHORT",
-      "why": "24s +48.8% pompa",
+      "why": "24s +56.23% pompa",
       "trigger": "ilk 15m dagitim / RSI gevsemesi / ask duvari",
-      "price": 0.10874
-    },
-    {
-      "symbol": "INITUSDT",
-      "bias": "SHORT",
-      "why": "24s +25.07% pompa",
-      "trigger": "ilk 15m dagitim / RSI gevsemesi / ask duvari",
-      "price": 0.32161
+      "price": 0.11205
     }
   ],
   "watch_manual": [
@@ -137,164 +140,164 @@
   "gainers": [
     {
       "symbol": "SKYAIUSDT",
-      "price": 0.10874,
-      "change24h": 48.8,
-      "vol24_usdt": 48346029.0,
+      "price": 0.11205,
+      "change24h": 56.23,
+      "vol24_usdt": 48191642.0,
+      "funding_pct": 0.005
+    },
+    {
+      "symbol": "STRKUSDT",
+      "price": 0.053162,
+      "change24h": 20.04,
+      "vol24_usdt": 15038309.0,
+      "funding_pct": -0.0219
+    },
+    {
+      "symbol": "POWERUSDT",
+      "price": 0.13762,
+      "change24h": 18.62,
+      "vol24_usdt": 6924468.0,
+      "funding_pct": 0.0309
+    },
+    {
+      "symbol": "CYSUSDT",
+      "price": 0.0444,
+      "change24h": 17.87,
+      "vol24_usdt": 20856138.0,
+      "funding_pct": 0.005
+    },
+    {
+      "symbol": "RESOLVUSDT",
+      "price": 0.01029,
+      "change24h": 16.8,
+      "vol24_usdt": 20161755.0,
       "funding_pct": 0.005
     },
     {
       "symbol": "INITUSDT",
-      "price": 0.32161,
-      "change24h": 25.07,
-      "vol24_usdt": 21229802.0,
-      "funding_pct": -0.4169
-    },
-    {
-      "symbol": "POWERUSDT",
-      "price": 0.137,
-      "change24h": 20.22,
-      "vol24_usdt": 6463676.0,
-      "funding_pct": 0.0405
-    },
-    {
-      "symbol": "STRKUSDT",
-      "price": 0.052834,
-      "change24h": 20.11,
-      "vol24_usdt": 13991798.0,
-      "funding_pct": -0.0157
-    },
-    {
-      "symbol": "RESOLVUSDT",
-      "price": 0.01084,
-      "change24h": 18.73,
-      "vol24_usdt": 19336515.0,
-      "funding_pct": 0.005
-    },
-    {
-      "symbol": "CYSUSDT",
-      "price": 0.04349,
-      "change24h": 16.78,
-      "vol24_usdt": 19943820.0,
-      "funding_pct": 0.005
+      "price": 0.32314,
+      "change24h": 16.46,
+      "vol24_usdt": 19028887.0,
+      "funding_pct": -0.5994
     },
     {
       "symbol": "USELESSUSDT",
-      "price": 0.13028,
-      "change24h": 12.67,
-      "vol24_usdt": 10696573.0,
-      "funding_pct": 0.0216
+      "price": 0.12689,
+      "change24h": 10.67,
+      "vol24_usdt": 10001789.0,
+      "funding_pct": 0.0486
     }
   ],
   "losers": [
     {
       "symbol": "BTWUSDT",
-      "price": 1.95045,
-      "change24h": -35.91,
-      "vol24_usdt": 49207401.0,
-      "funding_pct": -0.0571
+      "price": 1.78,
+      "change24h": -40.89,
+      "vol24_usdt": 49035470.0,
+      "funding_pct": -0.0975
     },
     {
       "symbol": "AKEUSDT",
-      "price": 0.0003957,
-      "change24h": -30.3,
-      "vol24_usdt": 3670970.0,
-      "funding_pct": 0.0083
-    },
-    {
-      "symbol": "OUSDT",
-      "price": 0.4089,
-      "change24h": -23.97,
-      "vol24_usdt": 10771846.0,
-      "funding_pct": -0.2407
+      "price": 0.0003966,
+      "change24h": -29.3,
+      "vol24_usdt": 3705668.0,
+      "funding_pct": 0.005
     },
     {
       "symbol": "MMTUSDT",
-      "price": 0.1325,
-      "change24h": -18.56,
-      "vol24_usdt": 24498965.0,
-      "funding_pct": -0.1291
+      "price": 0.1326,
+      "change24h": -23.48,
+      "vol24_usdt": 20854580.0,
+      "funding_pct": -0.1158
     },
     {
       "symbol": "ONDOUSDT",
-      "price": 0.189,
-      "change24h": -15.44,
-      "vol24_usdt": 15811300.0,
-      "funding_pct": -0.0399
+      "price": 0.1825,
+      "change24h": -17.87,
+      "vol24_usdt": 20491557.0,
+      "funding_pct": -0.0393
+    },
+    {
+      "symbol": "OUSDT",
+      "price": 0.4467,
+      "change24h": -14.49,
+      "vol24_usdt": 10431525.0,
+      "funding_pct": -0.3595
     },
     {
       "symbol": "FETUSDT",
-      "price": 0.0806,
-      "change24h": -11.72,
-      "vol24_usdt": 4143272.0,
+      "price": 0.079,
+      "change24h": -11.53,
+      "vol24_usdt": 4581586.0,
       "funding_pct": 0.01
     },
     {
-      "symbol": "ENAUSDT",
-      "price": 0.12257,
-      "change24h": -11.43,
-      "vol24_usdt": 28898619.0,
-      "funding_pct": 0.005
+      "symbol": "BARDUSDT",
+      "price": 0.0823,
+      "change24h": -11.12,
+      "vol24_usdt": 2430765.0,
+      "funding_pct": -0.0375
     }
   ],
   "tape": {
-    "BRUSDT": {
-      "symbol": "BRUSDT",
-      "price": 0.33779,
-      "change24h": 0.2,
-      "funding_pct": 0.005,
-      "oi": 6826169.0,
-      "vol24_usdt": 255260.0,
-      "range_loc": 65.3,
-      "high24": 0.34329,
-      "low24": 0.32743,
-      "book_imb": -1.4,
-      "ask_wall": {
-        "price": 0.3379,
-        "size": 5009.0
-      },
-      "bid_wall": {
-        "price": 0.3372,
-        "size": 1357.0
-      }
-    },
     "SYNUSDT": {
       "symbol": "SYNUSDT",
-      "price": 0.08414,
-      "change24h": -3.65,
+      "price": 0.0825,
+      "change24h": -4.68,
       "funding_pct": 0.005,
-      "oi": 6681639.0,
-      "vol24_usdt": 210905.0,
-      "range_loc": 11.4,
+      "oi": 6539033.0,
+      "vol24_usdt": 200517.0,
+      "range_loc": 2.7,
       "high24": 0.08874,
-      "low24": 0.08355,
-      "book_imb": -49.2,
+      "low24": 0.08233,
+      "book_imb": 61.7,
       "ask_wall": {
-        "price": 0.08415,
-        "size": 8072.0
+        "price": 0.08262,
+        "size": 18889.0
       },
       "bid_wall": {
-        "price": 0.08384,
-        "size": 26385.0
+        "price": 0.08238,
+        "size": 3950.0
+      }
+    },
+    "BRUSDT": {
+      "symbol": "BRUSDT",
+      "price": 0.3312,
+      "change24h": -2.46,
+      "funding_pct": 0.005,
+      "oi": 6818407.0,
+      "vol24_usdt": 198148.0,
+      "range_loc": 23.8,
+      "high24": 0.34329,
+      "low24": 0.32743,
+      "book_imb": -94.6,
+      "ask_wall": {
+        "price": 0.33179,
+        "size": 1484.0
+      },
+      "bid_wall": {
+        "price": 0.33139,
+        "size": 1030.0
       }
     },
     "SKYAIUSDT": {
       "symbol": "SKYAIUSDT",
-      "price": 0.10877,
-      "change24h": 49.68,
+      "price": 0.11148,
+      "change24h": 55.87,
       "funding_pct": 0.005,
-      "oi": 74469210.0,
-      "vol24_usdt": 48325422.0,
-      "range_loc": 76.5,
+      "oi": 74878103.0,
+      "vol24_usdt": 48197979.0,
+      "range_loc": 81.2,
       "high24": 0.121,
-      "low24": 0.06891,
-      "book_imb": 11.1,
+      "low24": 0.07031,
+      "book_imb": -12.2,
       "ask_wall": {
-        "price": 0.10895,
-        "size": 9158.0
+        "price": 0.11156,
+        "size": 10702.0
       },
       "bid_wall": {
-        "price": 0.10867,
-        "size": 13791.0
+        "price": 0.11132,
+        "size": 14288.0
       }
     }
   }
